@@ -1,10 +1,7 @@
 # JointQ-JEPA
 
 JointQ-JEPA estimates speed of sound (SoS) and attenuation (ATT) from one
-plane wave of complex ultrasound IQ data. A complex attention block extracts IQ
-features. The encoder adds log-envelope embeddings and processes 512 tokens
-through 11 Transformer blocks. The decoder combines features from blocks
-3, 6, 9 and 11 and predicts each property with its own boundary-guided head.
+plane wave of complex ultrasound IQ data.
 
 ## Installation
 
@@ -41,7 +38,7 @@ and depth order. Channel 0 is SoS in m/s. Channel 1 is ATT in dB/cm at
 5 MHz. For rat liver validation, average SoS over each animal's ten frames,
 all lateral positions and depths of 5–15 mm.
 
-## Results from the paper
+## Results
 
 **Figure 2.** SoS and ATT reconstructions on FSD and ISD.
 
