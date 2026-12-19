@@ -1,0 +1,22 @@
+{
+  "input_shape": [
+    2048,
+    64
+  ],
+  "patch_size": [
+    16,
+    16
+  ],
+  "complex_dim": 192,
+  "real_depth": 11,
+  "heads": 6,
+  "mlp_ratio": 4,
+  "predictor_width": 384,
+  "predictor_depth": 6,
+  "output_shape": [
+    128,
+    256
+  ],
+  "gradient_checkpointing": false,
+  "dropout": 0.0
+}

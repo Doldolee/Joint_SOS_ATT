@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jointq-jepa"
+version = "0.1.0"
+description = "Joint speed of sound and attenuation estimation from single-plane-wave IQ"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.4,<3", "numpy>=1.26,<3", "scipy>=1.11,<2"]
+
+[project.scripts]
+jointq-jepa = "jointq_jepa.util:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["jointq_jepa*"]

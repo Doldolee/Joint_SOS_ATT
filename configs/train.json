@@ -1,0 +1,39 @@
+{
+  "seed": 17,
+  "lr": 0.00015,
+  "weight_decay": 0.05,
+  "microbatch": 32,
+  "accumulate": 2,
+  "workers": 3,
+  "clip_grad": 1.0,
+  "mask": {
+    "targets": 4,
+    "scale": [
+      0.25,
+      0.35
+    ],
+    "minimum_context_fraction": 0.1,
+    "retries": 64,
+    "strategies": [
+      "depth_band",
+      "lateral_stripe",
+      "rectangle"
+    ]
+  },
+  "pretrain": {
+    "epochs": 100,
+    "warmup_epochs": 10
+  },
+  "finetune": {
+    "epochs": 100,
+    "warmup_epochs": 5,
+    "validate_every": 5,
+    "reconstruction": "mse"
+  },
+  "boundary_loss": {
+    "edge_weight": 0.05,
+    "edge_kappa": 0.1,
+    "edge_positive_weight": 4.0,
+    "dice_weight": 1.0
+  }
+}

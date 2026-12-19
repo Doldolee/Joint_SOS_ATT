@@ -1,0 +1,34 @@
+# Local data, outputs and checkpoints
+/data/
+/runs/
+/results/
+/outputs/
+*.npy
+*.npz
+*.h5
+*.mat
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+/samples/*
+!/samples/isd_iq.npy
+!/weights/simulation_best.pt
+!/weights/rat_liver_best.pt
+
+# Development files
+/tests/
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.partial
+.pytest_cache/
+.ruff_cache/
+.venv*/
+.env*
+.vscode/
+.idea/
+build/
+dist/
+.DS_Store
+._*
